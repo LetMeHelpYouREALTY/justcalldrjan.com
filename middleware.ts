@@ -4,6 +4,14 @@ import { isAdminProtectedPath, verifyAdminBasicAuth } from '@/lib/admin-auth'
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
+
+  // Old links with a trailing backslash (/contact\ or /contact%5C) crashed with a 500.
+  // Send them to the real page with a permanent redirect.
+  if (/(?:%5C|\\)+$/i.test(pathname)) {
+    const url = request.nextUrl.clone()
+    url.pathname = pathname.replace(/(?:%5C|\\)+$/i, '') || '/'
+    return NextResponse.redirect(url, 308)
+  }
   const requestHeaders = new Headers(request.headers)
   requestHeaders.set('x-pathname', pathname)
 
