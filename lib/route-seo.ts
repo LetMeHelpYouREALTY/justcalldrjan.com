@@ -16,12 +16,12 @@ function entry(
 export const ROUTE_SEO: Record<string, PageSeoInput> = {
   '/': entry(
     'Luxury Homes That Did Not Sell | Dr. Jan Duffy',
-    'Las Vegas luxury homes that expired with the last agent. Dr. Jan Duffy, REALTOR®, writes a private relist plan. 9406 W Lake Mead Blvd, Suite 100. Call (702) 500-1955.',
+    'Las Vegas luxury homes that expired with the last agent. Dr. Jan Duffy, REALTOR®, writes a private relist plan. Call (702) 500-1955.',
     true,
   ),
   '/private-listing-review': entry(
     'Private Listing Review',
-    'Book a private review of a Las Vegas luxury home that did not sell with the previous agent. Dr. Jan Duffy, 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.',
+    'Book a private review of a Las Vegas luxury home that did not sell with the previous agent. Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties.',
   ),
   '/about': entry(
     'About Dr. Jan Duffy',

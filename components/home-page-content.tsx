@@ -47,7 +47,7 @@ const areas = [
   {
     href: '/neighborhoods/summerlin',
     label: 'Luxury homes in Summerlin',
-    note: 'Red Rock views, golf, and the office on Lake Mead Blvd in 89134.',
+    note: 'Red Rock views and golf.',
   },
   {
     href: '/neighborhoods/summerlin/the-trails',
@@ -95,7 +95,7 @@ const faqs = [
   {
     question: 'Which Las Vegas areas do you relist?',
     answer:
-      'The desk is at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Most of the work is Summerlin, Henderson, Lake Las Vegas, MacDonald Ranch, and luxury condos with Strip views.',
+      'Most of the work is Summerlin, Henderson, Lake Las Vegas, MacDonald Ranch, and luxury condos with Strip views.',
   },
   {
     question: 'How do I reach Dr. Jan Duffy?',
@@ -159,8 +159,7 @@ export default function HomePageContent() {
         <div className="mx-auto max-w-3xl">
           <h2 className="font-display text-4xl">If the last agent did not sell it</h2>
           <p className="mt-4 text-lg leading-relaxed text-[#3f3832]">
-            Call Dr. Jan Duffy at {OFFICE.ctaPhoneDisplay}. She is a REALTOR® licensed since 2008 · 35 years in Las Vegas, at {OFFICE.streetAddress}, {OFFICE.locality}, {OFFICE.region}{' '}
-            {OFFICE.postalCode}. She reads the expired or withdrawn file, prices the home to current comps,
+            Call Dr. Jan Duffy at {OFFICE.ctaPhoneDisplay}. She is a REALTOR® licensed since 2008 · 35 years in Las Vegas, with {OFFICE.brokerage}. She reads the expired or withdrawn file, prices the home to current comps,
             orders new photos, and reports every week.
           </p>
         </div>

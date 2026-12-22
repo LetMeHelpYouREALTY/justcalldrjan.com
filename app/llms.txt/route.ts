@@ -1,5 +1,5 @@
 import { canonicalUrlForPath } from '@/lib/create-page-metadata'
-import { OFFICE, OFFICE_ONE_LINE } from '@/lib/office'
+import { OFFICE } from '@/lib/office'
 import { ROUTE_SEO } from '@/lib/route-seo'
 
 export const revalidate = 86400
@@ -24,7 +24,7 @@ export function GET() {
     `Generated ${generated} from the site's published contact constants. This file lists contact, license, and page details only. It is not a market report.`,
     '',
     '## Contact',
-    `- Office: ${OFFICE_ONE_LINE}`,
+    `- Brokerage: ${OFFICE.brokerage}`,
     `- Call or text: ${OFFICE.ctaPhoneDisplay}`,
     `- Office line: ${OFFICE.officePhoneDisplay}`,
     `- Email: ${OFFICE.email}`,

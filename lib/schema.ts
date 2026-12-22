@@ -19,20 +19,16 @@ export const DR_JAN_INFO = {
   location: 'Las Vegas, NV',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: OFFICE.streetAddress,
     addressLocality: OFFICE.locality,
     addressRegion: OFFICE.region,
-    postalCode: OFFICE.postalCode,
     addressCountry: OFFICE.country,
   },
 }
 
 export const OFFICE_POSTAL_ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: OFFICE.streetAddress,
   addressLocality: OFFICE.locality,
   addressRegion: OFFICE.region,
-  postalCode: OFFICE.postalCode,
   addressCountry: OFFICE.country,
 } as const
 
@@ -85,11 +81,6 @@ export function getRealEstateAgentNode() {
     email: OFFICE.email,
     address: OFFICE_POSTAL_ADDRESS,
     sameAs: [...AGENT_PROFILE_URLS],
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: OFFICE.latitude,
-      longitude: OFFICE.longitude,
-    },
     openingHoursSpecification: OPENING_HOURS,
     areaServed: AREA_SERVED,
     hasCredential: {

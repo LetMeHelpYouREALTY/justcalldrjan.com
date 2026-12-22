@@ -1,8 +1,6 @@
 import {
   OFFICE,
-  OFFICE_DIRECTIONS_URL,
-  OFFICE_MAP_EMBED_URL,
-  OFFICE_ONE_LINE,
+  BOOK_CALL_URL,
   OFFICE_REVIEWS_URL,
 } from '@/lib/office'
 
@@ -19,11 +17,11 @@ export default function OfficePanel() {
             {OFFICE.agentName}
           </h2>
           <p className="mt-4 text-[#3f3832]">Las Vegas REALTOR®</p>
-          <address className="mt-6 not-italic leading-relaxed">
-            {OFFICE.streetAddress}
+          <p className="mt-6 leading-relaxed">
+            {OFFICE.brokerage}
             <br />
-            {OFFICE.locality}, {OFFICE.region} {OFFICE.postalCode}
-          </address>
+            License {OFFICE.license}
+          </p>
           <p className="mt-4">
             <a className="underline decoration-[#9a7b4f] underline-offset-4" href={`tel:${OFFICE.ctaPhoneTel}`}>
               Call or text {OFFICE.ctaPhoneDisplay}
@@ -47,22 +45,14 @@ export default function OfficePanel() {
             <a className={actionClass} href={`tel:${OFFICE.ctaPhoneTel}`}>
               Call
             </a>
-            <a className={actionClass} href={OFFICE_DIRECTIONS_URL} target="_blank" rel="noopener noreferrer">
-              Directions
+            <a className={actionClass} href={BOOK_CALL_URL} target="_blank" rel="noopener">
+              Book a call
             </a>
             <a className={actionClass} href={OFFICE_REVIEWS_URL} target="_blank" rel="noopener noreferrer">
               View Google Reviews
             </a>
           </div>
         </div>
-        <iframe
-          title={`Map to ${OFFICE.agentName}, ${OFFICE_ONE_LINE}`}
-          src={OFFICE_MAP_EMBED_URL}
-          className="h-80 w-full border border-[#d9d0c3] bg-[#efe8dc] lg:h-full lg:min-h-[420px]"
-          loading="lazy"
-          allowFullScreen
-          referrerPolicy="no-referrer-when-downgrade"
-        />
       </div>
     </section>
   )

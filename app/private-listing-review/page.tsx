@@ -35,8 +35,7 @@ export default function PrivateListingReviewPage() {
               A quiet read of the home that did not sell.
             </h1>
             <p id="answer" className="mt-6 max-w-xl text-lg text-[#e6dccb]">
-              Call {OFFICE.agentName} at {OFFICE.ctaPhoneDisplay}. She works at {OFFICE.streetAddress}, {OFFICE.locality}, {OFFICE.region}{' '}
-              {OFFICE.postalCode}. She reads the expired file, prices the home to current comps, orders new
+              Call {OFFICE.agentName} at {OFFICE.ctaPhoneDisplay}. She works with {OFFICE.brokerage}. She reads the expired file, prices the home to current comps, orders new
               photos, and reports every week.
             </p>
             <ul className="mt-10 space-y-4 text-[#e6dccb]">
@@ -47,7 +46,7 @@ export default function PrivateListingReviewPage() {
             <p className="mt-10 text-sm text-[#c4a574]">
               {OFFICE.agentName} · REALTOR®
               <br />
-              {OFFICE.streetAddress}, {OFFICE.locality}, {OFFICE.region} {OFFICE.postalCode}
+              {OFFICE.brokerage} · License {OFFICE.license}
               <br />
               <a className="underline underline-offset-4" href={`tel:${OFFICE.ctaPhoneTel}`}>
                 {OFFICE.ctaPhoneDisplay}
