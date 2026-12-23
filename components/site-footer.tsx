@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { OFFICE, BOOK_CALL_URL, OFFICE_REVIEWS_URL } from '@/lib/office'
+import { OFFICE, BOOK_CALL_URL } from '@/lib/office'
 
 export default function SiteFooter() {
   const currentYear = new Date().getFullYear()
@@ -44,9 +44,6 @@ export default function SiteFooter() {
             </a>
             <a href={BOOK_CALL_URL} className="underline decoration-[#c4a574] underline-offset-4" target="_blank" rel="noopener">
               Book a call
-            </a>
-            <a href={OFFICE_REVIEWS_URL} className="underline decoration-[#c4a574] underline-offset-4" target="_blank" rel="noopener noreferrer">
-              View Google Reviews
             </a>
           </div>
         </div>

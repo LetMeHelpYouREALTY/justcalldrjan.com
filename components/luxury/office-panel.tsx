@@ -1,7 +1,6 @@
 import {
   OFFICE,
   BOOK_CALL_URL,
-  OFFICE_REVIEWS_URL,
 } from '@/lib/office'
 
 const actionClass =
@@ -47,9 +46,6 @@ export default function OfficePanel() {
             </a>
             <a className={actionClass} href={BOOK_CALL_URL} target="_blank" rel="noopener">
               Book a call
-            </a>
-            <a className={actionClass} href={OFFICE_REVIEWS_URL} target="_blank" rel="noopener noreferrer">
-              View Google Reviews
             </a>
           </div>
         </div>
